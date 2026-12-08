@@ -54,6 +54,6 @@ Graduation Year: 2025
 
 ## 🔗 Connect With Me
 
-LinkedIn: https://www.linkedin.com/in/sindhuja-mamidipelli-4b86a8422
+LinkedIn: https://www.linkedin.com/in/sindhuja-mamidipelli
 
 GitHub: https://github.com/Sindhuja-Mamidipelli
